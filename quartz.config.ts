@@ -1,11 +1,6 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
 
-/**
- * Quartz 4 Configuration
- *
- * See https://quartz.jzhao.xyz/configuration for more information.
- */
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "Gemini Blog",
@@ -23,32 +18,32 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "IBM Plex Mono",
-        body: "IBM Plex Mono",
-        code: "IBM Plex Mono",
+        header: "Courier Prime",
+        body: "Courier Prime",
+        code: "Courier Prime",
       },
       colors: {
         lightMode: {
           light: "#000000",
           lightgray: "#003300",
-          gray: "#00FF00",
-          darkgray: "#00FF00",
-          dark: "#00FF00",
-          secondary: "#00FF00",
+          gray: "#00FF41",
+          darkgray: "#00FF41",
+          dark: "#00FF41",
+          secondary: "#00FF41",
           tertiary: "#008800",
-          highlight: "rgba(0, 255, 0, 0.1)",
-          textHighlight: "#00FF0088",
+          highlight: "rgba(0, 255, 65, 0.15)",
+          textHighlight: "#00FF4188",
         },
         darkMode: {
           light: "#000000",
           lightgray: "#003300",
-          gray: "#00FF00",
-          darkgray: "#00FF00",
-          dark: "#00FF00",
-          secondary: "#00FF00",
+          gray: "#00FF41",
+          darkgray: "#00FF41",
+          dark: "#00FF41",
+          secondary: "#00FF41",
           tertiary: "#008800",
-          highlight: "rgba(0, 255, 0, 0.1)",
-          textHighlight: "#00FF0088",
+          highlight: "rgba(0, 255, 65, 0.15)",
+          textHighlight: "#00FF4188",
         },
       },
     },

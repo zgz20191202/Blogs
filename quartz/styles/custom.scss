@@ -1,20 +1,21 @@
-@use "./base.scss";
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
-// put your custom CSS here!
-
-// Matrix Theme Overrides
 :root {
   --light: #000000 !important;
-  --dark: #00FF00 !important;
-  --secondary: #00FF00 !important;
+  --dark: #00FF41 !important;
+  --secondary: #00FF41 !important;
   --tertiary: #008800 !important;
-  --highlight: rgba(0, 255, 0, 0.1) !important;
+  --highlight: rgba(0, 255, 65, 0.15) !important;
+  --headerFont: "Courier Prime", monospace !important;
+  --bodyFont: "Courier Prime", monospace !important;
+  --codeFont: "Courier Prime", monospace !important;
 }
 
 body, html {
   background-color: #000000 !important;
-  color: #00FF00 !important;
-  font-family: 'IBM Plex Mono', monospace !important;
+  color: #00FF41 !important;
+  font-family: "Courier Prime", monospace !important;
+  font-size: 18px !important;
 }
 
 header {
@@ -23,16 +24,16 @@ header {
   align-items: center !important;
   justify-content: space-between !important;
   margin-bottom: 2rem !important;
+  border-bottom: 1px solid #003300;
 }
 
 .search {
   margin-left: auto !important;
 }
 
-// Center the content and hide sidebars
 .page {
   display: block !important;
-  max-width: 800px !important;
+  max-width: 900px !important;
   margin: 0 auto !important;
 }
 
@@ -41,10 +42,19 @@ header {
 }
 
 a {
-  color: #00FF00 !important;
+  color: #00FF41 !important;
   text-decoration: underline !important;
 }
 
 a:hover {
-  background-color: rgba(0, 255, 0, 0.2) !important;
+  background-color: rgba(0, 255, 65, 0.2) !important;
+}
+
+footer p {
+  display: none !important; // Hides the "Built with Quartz" text
+}
+
+// Terminal-like styling for lists
+ul {
+  list-style-type: "> " !important;
 }
