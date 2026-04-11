@@ -36,7 +36,19 @@ export const defaultContentPageLayout: PageLayout = {
   ],
 }
 
-// components for pages that display lists of pages  (e.g. tags or folders)
+// Custom layout for the index page to include RecentNotes
+export const indexPageLayout: PageLayout = {
+  ...defaultContentPageLayout,
+  afterBody: [
+    Component.RecentNotes({
+      title: "Latest Blog Posts",
+      limit: 5,
+      linkToMore: "posts/",
+    }),
+  ],
+}
+
+// components for pages that display lists of pages (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
   left: [
