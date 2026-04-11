@@ -1,60 +1,47 @@
-@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-
 :root {
-  --light: #000000 !important;
-  --dark: #00FF41 !important;
-  --secondary: #00FF41 !important;
-  --tertiary: #008800 !important;
-  --highlight: rgba(0, 255, 65, 0.15) !important;
-  --headerFont: "Courier Prime", monospace !important;
-  --bodyFont: "Courier Prime", monospace !important;
-  --codeFont: "Courier Prime", monospace !important;
+  --light: #000000;
+  --lightgray: #003300;
+  --gray: #00FF41;
+  --darkgray: #00FF41;
+  --dark: #00FF41;
+  --secondary: #00FF41;
+  --tertiary: #00FF41;
+  --highlight: rgba(0, 255, 65, 0.15);
+  
+  --headerFont: "Courier New", Courier, monospace;
+  --bodyFont: "Courier New", Courier, monospace;
+  --codeFont: "Courier New", Courier, monospace;
 }
 
 body, html {
-  background-color: #000000 !important;
-  color: #00FF41 !important;
-  font-family: "Courier Prime", monospace !important;
-  font-size: 18px !important;
+  background-color: #000000;
+  color: #00FF41;
+  font-family: "Courier New", Courier, monospace;
 }
 
-header {
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  margin-bottom: 2rem !important;
-  border-bottom: 1px solid #003300;
-}
-
-.search {
-  margin-left: auto !important;
-}
-
-.page {
-  display: block !important;
-  max-width: 900px !important;
-  margin: 0 auto !important;
-}
-
-.left, .right {
-  display: none !important;
-}
-
+// Matrix Terminal Vibes
 a {
-  color: #00FF41 !important;
-  text-decoration: underline !important;
+  color: #00FF41;
+  text-decoration: none;
+  border-bottom: 1px dashed #00FF41;
 }
 
 a:hover {
-  background-color: rgba(0, 255, 65, 0.2) !important;
+  background-color: rgba(0, 255, 65, 0.2);
+  color: #00FF41;
 }
 
+// Ensure the sidebars are visible if they were hidden before
+.left, .right {
+  display: block;
+}
+
+// Hide the "Built with Quartz" footer if desired, or style it
 footer p {
-  display: none !important; // Hides the "Built with Quartz" text
+  opacity: 0.5;
 }
 
-// Terminal-like styling for lists
+// Terminal-like list markers
 ul {
-  list-style-type: "> " !important;
+  list-style-type: "> ";
 }
