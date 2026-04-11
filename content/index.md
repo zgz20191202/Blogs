@@ -7,7 +7,7 @@ title: Welcome to My Digital Garden
 ### Professional Profile
 - **Current Role:** Senior Associate of Performance Operations at PIMCO.
 - **Interests:** AI, Finance, and Entrepreneurship.
-- **Connect:** [LinkedIn Profile](https://www.linkedin.com/in/lance-zhao-865b40b1/)
+- **Connect:** [LinkedIn Profile](https://www.linkedin.com/in/lance-guanzheng-zhao/)
 
 ---
 

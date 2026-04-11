@@ -1,3 +1,50 @@
 @use "./base.scss";
 
 // put your custom CSS here!
+
+// Matrix Theme Overrides
+:root {
+  --light: #000000 !important;
+  --dark: #00FF00 !important;
+  --secondary: #00FF00 !important;
+  --tertiary: #008800 !important;
+  --highlight: rgba(0, 255, 0, 0.1) !important;
+}
+
+body, html {
+  background-color: #000000 !important;
+  color: #00FF00 !important;
+  font-family: 'IBM Plex Mono', monospace !important;
+}
+
+header {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  margin-bottom: 2rem !important;
+}
+
+.search {
+  margin-left: auto !important;
+}
+
+// Center the content and hide sidebars
+.page {
+  display: block !important;
+  max-width: 800px !important;
+  margin: 0 auto !important;
+}
+
+.left, .right {
+  display: none !important;
+}
+
+a {
+  color: #00FF00 !important;
+  text-decoration: underline !important;
+}
+
+a:hover {
+  background-color: rgba(0, 255, 0, 0.2) !important;
+}
