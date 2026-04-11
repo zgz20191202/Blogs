@@ -10,12 +10,16 @@ export const sharedPageComponents: SharedLayout = {
   ],
   afterBody: [],
   footer: Component.Footer({
-    links: {},
+    links: {
+      GitHub: "https://github.com/jackyzha0/quartz",
+    },
   }),
 }
 
+// components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
+    Component.Breadcrumbs(),
     Component.ArticleTitle(),
     Component.ContentMeta(),
     Component.TagList(),
@@ -24,20 +28,9 @@ export const defaultContentPageLayout: PageLayout = {
   right: [],
 }
 
-export const indexPageLayout: PageLayout = {
-  ...defaultContentPageLayout,
-  beforeBody: [], // Remove Breadcrumbs, Title, Date from index
-  afterBody: [
-    Component.RecentNotes({
-      title: "Latest Blog Posts",
-      limit: 5,
-      linkToMore: "posts/",
-    }),
-  ],
-}
-
+// components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
-  beforeBody: [Component.ArticleTitle()],
+  beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
   left: [],
   right: [],
 }
