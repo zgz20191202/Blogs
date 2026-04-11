@@ -1,5 +1,6 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
+import { SimpleSlug } from "./quartz/util/path"
 
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
@@ -7,14 +8,23 @@ export const sharedPageComponents: SharedLayout = {
   header: [
     Component.PageTitle(),
     Component.Search(),
-    Component.Darkmode(),
-    Component.Navbar(),
   ],
-  afterBody: [],
+  afterBody: [
+    Component.ConditionalRender({
+      component: Component.RecentNotes({
+        title: "",
+        limit: 10,
+        filter: (f) => f.slug?.startsWith("posts/") ?? false,
+        linkToMore: "posts/" as SimpleSlug,
+        showTags: false,
+      }),
+      condition: (props) => props.fileData.slug === "index",
+    }),
+  ],
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/jackyzha0/quartz",
-      LinkedIn: "https://www.linkedin.com/in/lance-guanzheng-zhao/",
+      "LinkedIn": "https://www.linkedin.com/in/lance-guanzheng-zhao/",
     },
   }),
 }
@@ -27,20 +37,13 @@ export const defaultContentPageLayout: PageLayout = {
     Component.ContentMeta(),
     Component.TagList(),
   ],
-  left: [
-    Component.Explorer(),
-  ],
-  right: [
-    Component.TableOfContents(),
-    Component.RecentNotes(),
-  ],
+  left: [],
+  right: [],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
-  left: [
-    Component.Explorer(),
-  ],
+  left: [],
   right: [],
 }

@@ -3,7 +3,7 @@ import * as Plugin from "./quartz/plugins"
 
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "GI Blog",
+    pageTitle: "TERMINAL_BLOG",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,

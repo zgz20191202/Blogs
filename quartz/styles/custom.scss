@@ -1,12 +1,12 @@
 :root {
   --light: #000000;
-  --lightgray: #003300;
+  --lightgray: #001a00;
   --gray: #00FF41;
-  --darkgray: #00FF41;
+  --darkgray: #0dff4a;
   --dark: #00FF41;
   --secondary: #00FF41;
   --tertiary: #00FF41;
-  --highlight: rgba(0, 255, 65, 0.15);
+  --highlight: rgba(0, 255, 65, 0.1);
   
   --headerFont: "Courier New", Courier, monospace;
   --bodyFont: "Courier New", Courier, monospace;
@@ -17,6 +17,8 @@ body, html {
   background-color: #000000;
   color: #00FF41;
   font-family: "Courier New", Courier, monospace;
+  text-shadow: 0 0 5px rgba(0, 255, 65, 0.5);
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="20" viewBox="0 0 10 20"><rect width="10" height="20" fill="%2300FF41"/></svg>'), auto;
 }
 
 // Matrix Terminal Vibes
@@ -24,24 +26,83 @@ a {
   color: #00FF41;
   text-decoration: none;
   border-bottom: 1px dashed #00FF41;
+  transition: all 0.2s ease;
 }
 
 a:hover {
   background-color: rgba(0, 255, 65, 0.2);
   color: #00FF41;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 1);
 }
 
-// Ensure the sidebars are visible if they were hidden before
-.left, .right {
+.excerpt {
+  opacity: 0.8;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+// Hide sidebars as we want a single column layout
+.sidebar {
+  display: none !important;
+}
+
+// Center the page
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page > #quartz-body {
+  width: 100%;
+  max-width: 800px;
+  grid-template-columns: 1fr;
+  grid-template-areas: "grid-header" "grid-center" "grid-footer";
+}
+
+.center, footer {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  width: 100%;
+}
+
+// Scanline effect
+body::before {
+  content: " ";
   display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 2;
+  background-size: 100% 4px, 3px 100%;
+  pointer-events: none;
 }
 
-// Hide the "Built with Quartz" footer if desired, or style it
-footer p {
-  opacity: 0.5;
+// Green glow for titles
+h1, h2, h3, h4, h5, h6 {
+  color: #00FF41 !important;
+  text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
-// Terminal-like list markers
-ul {
-  list-style-type: "> ";
+// Section lists
+ul.section-ul, ul.recent-ul {
+  list-style: none;
+  padding-left: 0;
 }
+
+li.section-li, li.recent-li {
+  margin-bottom: 2rem;
+  border-left: 2px solid #00FF41;
+  padding-left: 1rem;
+}
+
+li.section-li::before, li.recent-li::before {
+  content: "[POST] ";
+  font-weight: bold;
+}
+
