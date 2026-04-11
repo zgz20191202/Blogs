@@ -14,7 +14,7 @@ export const sharedPageComponents: SharedLayout = {
       component: Component.RecentNotes({
         title: "",
         limit: 10,
-        filter: (f) => f.slug !== "index" && f.slug !== "",
+        filter: (f) => f.slug !== "index" && f.slug !== "" && !f.slug?.startsWith("tags/") && !f.slug?.startsWith("docs/"),
         showTags: false,
       }),
       condition: (props) => props.fileData.slug === "index",
