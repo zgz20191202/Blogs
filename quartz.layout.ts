@@ -7,11 +7,13 @@ export const sharedPageComponents: SharedLayout = {
   header: [
     Component.PageTitle(),
     Component.Search(),
+    Component.Darkmode(),
   ],
   afterBody: [],
   footer: Component.Footer({
     links: {
       GitHub: "https://github.com/jackyzha0/quartz",
+      LinkedIn: "https://www.linkedin.com/in/lance-guanzheng-zhao/",
     },
   }),
 }
@@ -24,13 +26,20 @@ export const defaultContentPageLayout: PageLayout = {
     Component.ContentMeta(),
     Component.TagList(),
   ],
-  left: [],
-  right: [],
+  left: [
+    Component.Explorer(),
+  ],
+  right: [
+    Component.TableOfContents(),
+    Component.RecentNotes(),
+  ],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)
 export const defaultListPageLayout: PageLayout = {
   beforeBody: [Component.Breadcrumbs(), Component.ArticleTitle(), Component.ContentMeta()],
-  left: [],
+  left: [
+    Component.Explorer(),
+  ],
   right: [],
 }

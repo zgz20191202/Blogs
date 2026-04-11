@@ -18,9 +18,9 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "Courier Prime",
-        body: "Courier Prime",
-        code: "Courier Prime",
+        header: "Courier New",
+        body: "Courier New",
+        code: "Courier New",
       },
       colors: {
         lightMode: {
@@ -30,7 +30,7 @@ const config: QuartzConfig = {
           darkgray: "#00FF41",
           dark: "#00FF41",
           secondary: "#00FF41",
-          tertiary: "#008800",
+          tertiary: "#00FF41",
           highlight: "rgba(0, 255, 65, 0.15)",
           textHighlight: "#00FF4188",
         },
@@ -41,7 +41,7 @@ const config: QuartzConfig = {
           darkgray: "#00FF41",
           dark: "#00FF41",
           secondary: "#00FF41",
-          tertiary: "#008800",
+          tertiary: "#00FF41",
           highlight: "rgba(0, 255, 65, 0.15)",
           textHighlight: "#00FF4188",
         },
