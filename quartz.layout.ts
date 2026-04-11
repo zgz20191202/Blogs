@@ -38,23 +38,7 @@ export const defaultContentPageLayout: PageLayout = {
   ],
   left: [],
   right: [],
-  afterBody: [
-    Component.Comments({
-      provider: "giscus",
-      options: {
-        // You will need to fill these in with your own Giscus details
-        // See https://giscus.app/ for instructions
-        repo: "zgz20191202/Blogs",
-        repoId: "R_kgDON-zBdw", // Placeholder - user needs to provide real ID
-        category: "Announcements",
-        categoryId: "DIC_kwDON-zBd84CnWst", // Placeholder - user needs to provide real ID
-        mapping: "pathname",
-        strict: true,
-        reactionsEnabled: true,
-        inputPosition: "bottom",
-      },
-    }),
-  ],
+  afterBody: [],
 }
 
 // components for pages that display lists of pages  (e.g. tags or folders)
