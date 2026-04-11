@@ -8,6 +8,7 @@ export const sharedPageComponents: SharedLayout = {
     Component.PageTitle(),
     Component.Search(),
     Component.Darkmode(),
+    Component.Navbar(),
   ],
   afterBody: [],
   footer: Component.Footer({
