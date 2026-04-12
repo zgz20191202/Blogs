@@ -19,19 +19,6 @@ export const sharedPageComponents: SharedLayout = {
       }),
       condition: (props) => props.fileData.slug === "index",
     }),
-    Component.Comments({
-      provider: 'giscus',
-      options: {
-        // from data-repo
-        repo: 'your-github-username/your-repo-name',
-        // from data-repo-id
-        repoId: 'YOUR_REPO_ID',
-        // from data-category
-        category: 'Announcements',
-        // from data-category-id
-        categoryId: 'YOUR_CATEGORY_ID',
-      }
-    }),
   ],
   footer: Component.Footer({
     links: {
