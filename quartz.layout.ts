@@ -22,7 +22,7 @@ export const sharedPageComponents: SharedLayout = {
   ],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/jackyzha0/quartz",
+      GitHub: "https://github.com/zgz20191202",
       "LinkedIn": "https://www.linkedin.com/in/lance-guanzheng-zhao/",
     },
   }),
