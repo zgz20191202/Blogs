@@ -1,5 +1,5 @@
 ---
-title: Home
+title: Welcome
 ---
 
-Welcome to my terminal blog. Check out the latest entries below.
+Welcome to my terminal blog.
