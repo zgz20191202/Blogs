@@ -8,7 +8,8 @@ const config: QuartzConfig = {
     enableSPA: true,
     enablePopovers: true,
     analytics: {
-      provider: "plausible",
+      provider: "goatcounter",
+      websiteId: "terminalblog", 
     },
     locale: "en-US",
     baseUrl: "zgz20191202.github.io/Blogs",
