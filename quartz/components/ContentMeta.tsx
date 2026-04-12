@@ -6,6 +6,9 @@ import { i18n } from "../i18n"
 import { JSX } from "preact"
 import style from "./styles/contentMeta.scss"
 
+// @ts-ignore
+import script from "./scripts/viewCount.inline"
+
 interface ContentMetaOptions {
   /**
    * Whether to display reading time
@@ -43,7 +46,7 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
       }
 
       // Views Placeholder
-      segments.push(<span class="view-count">0 views</span>)
+      segments.push(<span class="view-count" data-slug={fileData.slug}>0 views</span>)
 
       return (
         <p show-comma={options.showComma} class={classNames(displayClass, "content-meta")}>
@@ -56,6 +59,7 @@ export default ((opts?: Partial<ContentMetaOptions>) => {
   }
 
   ContentMetadata.css = style
+  ContentMetadata.afterDOMLoaded = script
 
   return ContentMetadata
 }) satisfies QuartzComponentConstructor
