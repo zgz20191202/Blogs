@@ -75,7 +75,6 @@ export const PageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort
             <div class="section">
               <p class="meta">
                 {page.dates && <Date date={getDate(cfg, page)!} locale={cfg.locale} />}
-                {page.dates && <span class="view-count">, 0 views</span>}
               </p>
               <div class="desc">
                 <h3>

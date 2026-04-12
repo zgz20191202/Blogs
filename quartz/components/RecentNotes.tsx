@@ -57,7 +57,6 @@ export default ((userOpts?: Partial<Options>) => {
                     {page.dates && (
                       <p class="meta">
                         <Date date={getDate(cfg, page)!} locale={cfg.locale} />
-                        <span class="view-count">, 0 views</span>
                       </p>
                     )}
                     {page.description && <p class="excerpt">{page.description}</p>}
